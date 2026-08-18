@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sakura Sushi — Fresh Handcrafted Sushi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page">
+    <main class="shell">
+      <!-- Header -->
+      <header class="header">
+        <a href="index.html" class="logo" aria-label="Sakura Sushi home">
+          <span class="logo-dot"></span>
+          <span class="logo-dot"></span>
+          <span class="logo-dot"></span>
+          <span class="logo-dot"></span>
+        </a>
+        <nav class="nav">
+          <a href="about.html">About Us</a>
+          <a href="blog.html">Our Blog</a>
+          <a href="shop.html">Our Shop</a>
+        </nav>
+        <a href="shop.html" class="btn-order">Order Now</a>
+      </header>
+
+      <div class="content">
+        <!-- Hero -->
+        <section class="hero">
+          <div class="hero-text">
+            <h1>
+              <span class="hero-bold">Fresh Handcrafted</span>
+              <span class="hero-light">Delicious Sushi</span>
+            </h1>
+            <p class="hero-sub">We craft fresh, premium sushi every day.</p>
+          </div>
+          <div class="hero-visual">
+            <div class="hero-plate-wrap">
+              <img
+                class="hero-plate"
+                src="hero.png"
+                alt="Fresh sushi platter"
+              />
+          
+        </section>
+
+        <!-- Categories -->
+        <aside class="categories" aria-label="Menu categories">
+          <ul class="category-list" id="categoryList">
+            <li>
+              <button type="button" class="category-btn active" data-category="maki">
+                <span class="category-dot"></span>
+                Maki Rolls
+              </button>
+            </li>
+            <li>
+              <button type="button" class="category-btn" data-category="nigiri">
+                <span class="category-dot"></span>
+                Nigiri
+              </button>
+            </li>
+            <li>
+              <button type="button" class="category-btn" data-category="sashimi">
+                <span class="category-dot"></span>
+                Sashimi
+              </button>
+            </li>
+            <li>
+              <button type="button" class="category-btn" data-category="appetizers">
+                <span class="category-dot"></span>
+                Appetizers
+              </button>
+            </li>
+          </ul>
+        </aside>
+
+        <!-- Product grid -->
+        <section class="products" aria-label="Menu items">
+          <div class="product-grid" id="productGrid"></div>
+          <button type="button" class="btn-next" id="btnNext" aria-label="Next items">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 18l6-6-6-6"/>
+            </svg>
+          </button>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
